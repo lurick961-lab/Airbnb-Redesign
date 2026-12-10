@@ -1,0 +1,220 @@
+/* Card — semantic/layout 토큰만 참조한다. primitive 직접 참조 금지(G1). */
+/* 표면색(surface)이 배경색(bg)과 같을 수 있으므로 경계는 테두리·그림자로 만든다. */
+.ds-card {
+  display: flex;
+  flex-direction: column;
+  gap: calc(var(--spacing) * 2);
+  padding: calc(var(--spacing) * 4);
+  border: var(--border-width-thin) solid var(--color-border);
+  border-radius: var(--radius-lg);
+  font-family: var(--font-sans);
+  font-size: var(--text-body-2);
+  line-height: var(--leading-normal);
+  background: var(--color-surface-raised);
+  box-shadow: var(--shadow-sm);
+  color: var(--color-text);
+}
+
+.ds-card:focus-visible {
+  outline: var(--border-width-thick) solid var(--color-primary);
+  outline-offset: var(--border-width-thick);
+}
+
+/* Exact geometry from Airbnb Card 238:2378. */
+.ds-card--airbnb {display:block; padding:0; border:0; background:transparent; box-shadow:none; font-family:var(--font-sans); line-height:normal; color:var(--color-text);}
+.ds-card--airbnb *, .ds-card--airbnb {box-sizing:border-box;}
+.ds-card--airbnb p {margin:0;}
+.ds-card--airbnb button {border:0; padding:0; background:transparent; font:inherit; color:inherit; cursor:pointer;}
+.ds-card--airbnb button:focus-visible {outline:var(--border-width-thick) solid var(--color-text); outline-offset:var(--border-width-thick);}
+.ds-card--airbnb a {color:inherit;}
+.ds-card--airbnb [data-name="gradient"] {background-image:var(--gradient-card-reserve);height:calc(var(--spacing) * 12.75);}
+.ds-card--airbnb [data-name="heart"][aria-pressed="true"] {color:var(--color-primary);}
+.ds-card__text-decoration-skip-ink-none {text-decoration-skip-ink:none}
+.ds-card__text-underline-position-from-font {text-underline-position:from-font}
+.ds-card__word-break-break-word {overflow-wrap:break-word}
+.ds-card__absolute {position:absolute}
+.ds-card__bg-b0b0b0 {background-color:var(--color-card-image)}
+.ds-card__bg-white {background-color:var(--color-card-badge)}
+.ds-card__block {display:block}
+.ds-card__border {border-width:var(--border-width-thin)}
+.ds-card__border-717171 {border-color:var(--color-card-strike)}
+.ds-card__border-ddd {border-color:var(--color-border)}
+.ds-card__border-b {border-bottom-width:var(--border-width-thin)}
+.ds-card__border-l {border-left-width:var(--border-width-thin)}
+.ds-card__border-solid {border-style:solid}
+.ds-card__border-t {border-top-width:var(--border-width-thin)}
+.ds-card__content-stretch {align-content:stretch}
+.ds-card__contents {display:contents}
+.ds-card__decoration-from-font {text-decoration-thickness:from-font}
+.ds-card__decoration-solid {text-decoration-style:solid}
+.ds-card__drop-shadow-0px-6px-8px-rgba-0-0-0-0-12 {box-shadow:var(--shadow-card-drop-shadow)}
+.ds-card__flex {display:flex}
+.ds-card__flex-col {flex-direction:column}
+.ds-card__flex-none {flex:none}
+.ds-card__font-sf-pro-medium {font-family:var(--font-sans)}
+.ds-card__font-sf-pro-regular {font-family:var(--font-sans)}
+.ds-card__font-sf-pro-semibold {font-family:var(--font-sans)}
+.ds-card__font-510 {font-weight:var(--font-weight-card-weight-510)}
+.ds-card__font-590 {font-weight:var(--font-weight-card-weight-590)}
+.ds-card__font-normal {font-weight:var(--font-weight-regular)}
+.ds-card__gap-12px {gap:var(--spacing-card-length-12)}
+.ds-card__gap-4px {gap:var(--spacing-card-length-4)}
+.ds-card__gap-8px {gap:var(--spacing-card-length-8)}
+.ds-card__h-0 {height:0}
+.ds-card__h-106px {height:var(--spacing-card-length-106)}
+.ds-card__h-121-05 {height:121.05%}
+.ds-card__h-14px {height:var(--spacing-card-length-14)}
+.ds-card__h-15px {height:var(--spacing-card-length-15)}
+.ds-card__h-17px {height:var(--spacing-card-length-17)}
+.ds-card__h-212px {height:var(--spacing-card-length-212)}
+.ds-card__h-268px {height:var(--spacing-card-length-268)}
+.ds-card__h-26px {height:var(--spacing-card-length-26)}
+.ds-card__h-287px {height:var(--spacing-card-length-287)}
+.ds-card__h-289px {height:var(--spacing-card-length-289)}
+.ds-card__h-308px {height:var(--spacing-card-length-308)}
+.ds-card__h-387px {height:var(--spacing-card-length-387)}
+.ds-card__h-429px {height:var(--spacing-card-length-429)}
+.ds-card__h-509px {height:var(--spacing-card-length-509)}
+.ds-card__h-532px {height:var(--spacing-card-length-532)}
+.ds-card__h-56px {height:var(--spacing-card-length-56)}
+.ds-card__h-6px {height:var(--spacing-card-length-6)}
+.ds-card__h-78px {height:var(--spacing-card-length-78)}
+.ds-card__inset-0 {inset:0}
+.ds-card__inset-1px-0-0-0 {inset:var(--spacing-card-length-negative-1) 0 0 0}
+.ds-card__inset-2px-0-0-0 {inset:var(--spacing-card-length-negative-2) 0 0 0}
+.ds-card__inset-4-19-6-28-12-34-6-28 {inset:4.19% 6.28% 12.34% 6.28%}
+.ds-card__items-baseline {align-items:baseline}
+.ds-card__items-center {align-items:center}
+.ds-card__items-start {align-items:flex-start}
+.ds-card__justify-center {justify-content:center}
+.ds-card__justify-end {justify-content:flex-end}
+.ds-card__leading-0 {line-height:0}
+.ds-card__leading-normal {line-height:normal}
+.ds-card__left-0 {left:0}
+.ds-card__left-20-79 {left:-20.79%}
+.ds-card__left-102px {left:var(--spacing-card-length-102)}
+.ds-card__left-127px {left:var(--spacing-card-length-127)}
+.ds-card__left-138px {left:var(--spacing-card-length-138)}
+.ds-card__left-139px {left:var(--spacing-card-length-139)}
+.ds-card__left-160px {left:var(--spacing-card-length-160)}
+.ds-card__left-16px {left:var(--spacing-card-length-16)}
+.ds-card__left-186px {left:var(--spacing-card-length-186)}
+.ds-card__left-198px {left:var(--spacing-card-length-198)}
+.ds-card__left-209px {left:var(--spacing-card-length-209)}
+.ds-card__left-218px {left:var(--spacing-card-length-218)}
+.ds-card__left-235px {left:var(--spacing-card-length-235)}
+.ds-card__left-24px {left:var(--spacing-card-length-24)}
+.ds-card__left-255px {left:var(--spacing-card-length-255)}
+.ds-card__left-263px {left:var(--spacing-card-length-263)}
+.ds-card__left-284px {left:var(--spacing-card-length-284)}
+.ds-card__left-287px {left:var(--spacing-card-length-287)}
+.ds-card__left-294px {left:var(--spacing-card-length-294)}
+.ds-card__left-295px {left:var(--spacing-card-length-295)}
+.ds-card__left-2px {left:var(--spacing-card-length-2)}
+.ds-card__left-301px {left:var(--spacing-card-length-301)}
+.ds-card__left-309px {left:var(--spacing-card-length-309)}
+.ds-card__left-328px {left:var(--spacing-card-length-328)}
+.ds-card__left-36px {left:var(--spacing-card-length-36)}
+.ds-card__left-395px {left:var(--spacing-card-length-395)}
+.ds-card__left-399px {left:var(--spacing-card-length-399)}
+.ds-card__left-413px {left:var(--spacing-card-length-413)}
+.ds-card__left-432px {left:var(--spacing-card-length-432)}
+.ds-card__left-85px {left:var(--spacing-card-length-85)}
+.ds-card__max-w-none {max-width:none}
+.ds-card__overflow-clip {overflow:clip}
+.ds-card__overflow-hidden {overflow:hidden}
+.ds-card__pointer-events-none {pointer-events:none}
+.ds-card__px-24px {padding-inline:var(--spacing-card-length-24)}
+.ds-card__px-8px {padding-inline:var(--spacing-card-length-8)}
+.ds-card__py-16px {padding-block:var(--spacing-card-length-16)}
+.ds-card__py-4px {padding-block:var(--spacing-card-length-4)}
+.ds-card__relative {position:relative}
+.ds-card__rotate-180 {rotate:180deg}
+.ds-card__rounded-12px {border-radius:var(--spacing-card-length-12)}
+.ds-card__rounded-4px {border-radius:var(--spacing-card-length-4)}
+.ds-card__rounded-8px {border-radius:var(--spacing-card-length-8)}
+.ds-card__rounded-bl-12px {border-bottom-left-radius:var(--spacing-card-length-12)}
+.ds-card__rounded-br-12px {border-bottom-right-radius:var(--spacing-card-length-12)}
+.ds-card__rounded-tl-12px {border-top-left-radius:var(--spacing-card-length-12)}
+.ds-card__shadow-0px-6px-16px-0px-rgba-0-0-0-0-12 {box-shadow:var(--shadow-card-panel-shadow)}
+.ds-card__shrink-0 {flex-shrink:0}
+.ds-card__size-16px {width:var(--spacing-card-length-16);height:var(--spacing-card-length-16)}
+.ds-card__size-24px {width:var(--spacing-card-length-24);height:var(--spacing-card-length-24)}
+.ds-card__size-2px {width:var(--spacing-card-length-2);height:var(--spacing-card-length-2)}
+.ds-card__size-full {width:100%;height:100%}
+.ds-card__text-008a05 {color:var(--color-success)}
+.ds-card__text-222 {color:var(--color-text)}
+.ds-card__text-5e5e5e {color:var(--color-card-muted)}
+.ds-card__text-717171 {color:var(--color-card-strike)}
+.ds-card__text-0px {font-size:var(--text-card-text-0)}
+.ds-card__text-10px {font-size:var(--text-card-text-10)}
+.ds-card__text-12px {font-size:var(--text-card-text-12)}
+.ds-card__text-14px {font-size:var(--text-card-text-14)}
+.ds-card__text-16px {font-size:var(--text-card-text-16)}
+.ds-card__text-22px {font-size:var(--text-card-text-22)}
+.ds-card__text-white {color:var(--color-card-badge)}
+.ds-card__top-0 {top:0}
+.ds-card__top-10-53 {top:-10.53%}
+.ds-card__top-0-5px {top:var(--spacing-card-length-0-5)}
+.ds-card__top-100px {top:var(--spacing-card-length-100)}
+.ds-card__top-113px {top:var(--spacing-card-length-113)}
+.ds-card__top-129px {top:var(--spacing-card-length-129)}
+.ds-card__top-13px {top:var(--spacing-card-length-13)}
+.ds-card__top-142px {top:var(--spacing-card-length-142)}
+.ds-card__top-154px {top:var(--spacing-card-length-154)}
+.ds-card__top-156px {top:var(--spacing-card-length-156)}
+.ds-card__top-16px {top:var(--spacing-card-length-16)}
+.ds-card__top-178px {top:var(--spacing-card-length-178)}
+.ds-card__top-179px {top:var(--spacing-card-length-179)}
+.ds-card__top-193px {top:var(--spacing-card-length-193)}
+.ds-card__top-204px {top:var(--spacing-card-length-204)}
+.ds-card__top-211px {top:var(--spacing-card-length-211)}
+.ds-card__top-220px {top:var(--spacing-card-length-220)}
+.ds-card__top-227px {top:var(--spacing-card-length-227)}
+.ds-card__top-228px {top:var(--spacing-card-length-228)}
+.ds-card__top-244px {top:var(--spacing-card-length-244)}
+.ds-card__top-24px {top:var(--spacing-card-length-24)}
+.ds-card__top-251px {top:var(--spacing-card-length-251)}
+.ds-card__top-273px {top:var(--spacing-card-length-273)}
+.ds-card__top-276px {top:var(--spacing-card-length-276)}
+.ds-card__top-294px {top:var(--spacing-card-length-294)}
+.ds-card__top-303px {top:var(--spacing-card-length-303)}
+.ds-card__top-30px {top:var(--spacing-card-length-30)}
+.ds-card__top-317px {top:var(--spacing-card-length-317)}
+.ds-card__top-324px {top:var(--spacing-card-length-324)}
+.ds-card__top-329px {top:var(--spacing-card-length-329)}
+.ds-card__top-352px {top:var(--spacing-card-length-352)}
+.ds-card__top-364px {top:var(--spacing-card-length-364)}
+.ds-card__top-387px {top:var(--spacing-card-length-387)}
+.ds-card__top-399px {top:var(--spacing-card-length-399)}
+.ds-card__top-422px {top:var(--spacing-card-length-422)}
+.ds-card__top-42px {top:var(--spacing-card-length-42)}
+.ds-card__top-442px {top:var(--spacing-card-length-442)}
+.ds-card__top-465px {top:var(--spacing-card-length-465)}
+.ds-card__top-466px {top:var(--spacing-card-length-466)}
+.ds-card__top-489px {top:var(--spacing-card-length-489)}
+.ds-card__top-74px {top:var(--spacing-card-length-74)}
+.ds-card__top-86px {top:var(--spacing-card-length-86)}
+.ds-card__top-9px {top:var(--spacing-card-length-9)}
+.ds-card__underline {text-decoration:underline}
+.ds-card__w-124px {width:var(--spacing-card-length-124)}
+.ds-card__w-12px {width:var(--spacing-card-length-12)}
+.ds-card__w-148-25 {width:148.25%}
+.ds-card__w-162-5px {width:var(--spacing-card-length-162-5)}
+.ds-card__w-163px {width:var(--spacing-card-length-163)}
+.ds-card__w-303px {width:var(--spacing-card-length-303)}
+.ds-card__w-319px {width:var(--spacing-card-length-319)}
+.ds-card__w-324px {width:var(--spacing-card-length-324)}
+.ds-card__w-325px {width:var(--spacing-card-length-325)}
+.ds-card__w-327px {width:var(--spacing-card-length-327)}
+.ds-card__w-373px {width:var(--spacing-card-length-373)}
+.ds-card__w-37px {width:var(--spacing-card-length-37)}
+.ds-card__w-429px {width:var(--spacing-card-length-429)}
+.ds-card__w-477px {width:var(--spacing-card-length-477)}
+.ds-card__w-49px {width:var(--spacing-card-length-49)}
+.ds-card__w-57px {width:var(--spacing-card-length-57)}
+.ds-card__w-67px {width:var(--spacing-card-length-67)}
+.ds-card__whitespace-nowrap {white-space:nowrap}
+.ds-card__flip-y {scale:1 -1;}
+
+.ds-card--airbnb a:not([class]) {text-decoration:inherit;}

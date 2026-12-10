@@ -1,0 +1,11 @@
+{
+  "framework": "vite",
+  "buildCommand": "pnpm typecheck && pnpm web:build",
+  "outputDirectory": "dist",
+  "rewrites": [
+    {
+      "source": "/stays/anmok-beach-house",
+      "destination": "/index.html"
+    }
+  ]
+}

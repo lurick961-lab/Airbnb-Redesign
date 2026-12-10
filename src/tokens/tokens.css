@@ -1,0 +1,206 @@
+/**
+ * 생성 파일 — 직접 고치지 마세요. `pnpm ds:tokens` 로 다시 만듭니다.
+ * 학생 팔레트: 선언/승인 역할만 적용
+ * Figma: 학생 Figma / source ceb329738c59ee74
+ */
+@import "tailwindcss";
+
+@theme {
+  /* ── Primitive — hexcode 에 이름을 붙인 층. 화면에서 직접 쓰지 않는다. ── */
+  --color-accent-01: #F6D7DF;
+  --color-accent-02: #D03660;
+  --color-discounts: #008A05;
+  --color-error-01: #FEF8F6;
+  --color-error-02: #C13515;
+  --color-link: #004CC4;
+  --color-neutral-01: #F7F7F7;
+  --color-neutral-02: #EBEBEB;
+  --color-neutral-03: #DDDDDD;
+  --color-neutral-04: #D3D3D3;
+  --color-neutral-05: #C2C2C2;
+  --color-neutral-06: #B0B0B0;
+  --color-neutral-07: #717171;
+  --color-neutral-08: #5E5E5E;
+  --color-primary-01: #F6475F;
+  --color-primary-02: #FF385C;
+  --color-shade-01: #FFFFFF;
+  --color-shade-02: #222222;
+  --color-shade-02-5: rgba(34,34,34,0.05);
+  --color-shade-02-30: rgba(34,34,34,0.3);
+
+  /* ── Semantic — 역할. 컴포넌트는 이 층만 참조한다. ── */
+  --color-action-dot: var(--color-neutral-02);  /* human 1.00 */
+  --color-action-ink: var(--color-shade-02);  /* human 1.00 */
+  --color-action-label: var(--color-shade-01);  /* human 1.00 */
+  --color-action-muted: var(--color-neutral-03);  /* human 1.00 */
+  --color-action-ring: var(--color-neutral-04);  /* human 1.00 */
+  --color-action-tint: var(--color-shade-02-5);  /* human 1.00 */
+  --color-bg: var(--color-shade-01);  /* human 1.00 */
+  --color-border: var(--color-neutral-03);  /* human 1.00 */
+  --color-border-strong: var(--color-neutral-07);  /* human 1.00 */
+  --color-card-badge: var(--color-shade-01);  /* human 1.00 */
+  --color-card-icon-overlay: var(--color-shade-02-30);  /* human 1.00 */
+  --color-card-image: var(--color-neutral-06);  /* human 1.00 */
+  --color-card-muted: var(--color-neutral-08);  /* human 1.00 */
+  --color-card-strike: var(--color-neutral-07);  /* human 1.00 */
+  --color-danger: var(--color-error-02);  /* human 1.00 */
+  --color-info: var(--color-link);  /* human 1.00 */
+  --color-navigation-legal: var(--color-link);  /* human 1.00 */
+  --color-on-primary: var(--color-shade-02);  /* human 1.00 */
+  --color-primary: var(--color-primary-02);  /* human 1.00 */
+  --color-primary-active: var(--color-accent-01);  /* human 1.00 */
+  --color-primary-hover: var(--color-primary-01);  /* human 1.00 */
+  --color-success: var(--color-discounts);  /* human 1.00 */
+  --color-surface: var(--color-shade-01);  /* human 1.00 */
+  --color-surface-raised: var(--color-shade-01);  /* human 1.00 */
+  --color-text: var(--color-shade-02);  /* human 1.00 */
+  --color-text-disabled: var(--color-neutral-06);  /* human 1.00 */
+  --color-text-secondary: var(--color-neutral-07);  /* human 1.00 */
+  --color-warning: var(--color-error-02);  /* human 1.00 */
+
+  /* ── Layout — 간격·모서리·그림자·모션. ── */
+  --border-width-thick: 2px;  /* synthesized 0.30 */
+  --border-width-thin: 1px;
+  --color-overlay: rgb(0 0 0 / 45%);  /* synthesized 0.30 */
+  --duration-fast: 150ms;  /* synthesized 0.30 */
+  --duration-normal: 250ms;  /* synthesized 0.30 */
+  --ease-standard: cubic-bezier(0.2, 0, 0, 1);  /* synthesized 0.30 */
+  --font-sans: system-ui, -apple-system, 'Segoe UI', sans-serif;  /* synthesized 0.30 */
+  --text-action-small: 13px;
+  --text-body-1: 16px;  /* synthesized 0.30 */
+  --text-body-2: 14px;  /* synthesized 0.30 */
+  --text-card-text-0: 0px;
+  --text-card-text-10: 10px;
+  --text-card-text-12: 12px;
+  --text-card-text-14: 14px;
+  --text-card-text-16: 16px;
+  --text-card-text-22: 22px;
+  --text-link-small: 12px;
+  --text-title: 20px;  /* synthesized 0.30 */
+  --font-weight-bold: 700;  /* synthesized 0.30 */
+  --font-weight-button: 590;
+  --font-weight-card-weight-510: 510;
+  --font-weight-card-weight-590: 590;
+  --font-weight-medium: 500;  /* synthesized 0.30 */
+  --font-weight-regular: 400;  /* synthesized 0.30 */
+  --gradient-button-full-default: url("data:image/svg+xml;utf8,<svg viewBox='0 0 520 47' xmlns='http://www.w3.org/2000/svg' preserveAspectRatio='none'><rect x='0' y='0' height='100%' width='100%' fill='url(%23grad)' opacity='1'/><defs><radialGradient id='grad' gradientUnits='userSpaceOnUse' cx='0' cy='0' r='10' gradientTransform='matrix(54.056 -5.1113e-7 0.0000056551 66.436 -20.565 47)'><stop stop-color='rgba(211,55,83,1)' offset='0'/><stop stop-color='rgba(209,54,96,1)' offset='0.52835'/><stop stop-color='rgba(199,45,101,1)' offset='1'/></radialGradient></defs></svg>");
+  --gradient-button-full-hover: url("data:image/svg+xml;utf8,<svg viewBox='0 0 520 47' xmlns='http://www.w3.org/2000/svg' preserveAspectRatio='none'><rect x='0' y='0' height='100%' width='100%' fill='url(%23grad)' opacity='1'/><defs><radialGradient id='grad' gradientUnits='userSpaceOnUse' cx='0' cy='0' r='10' gradientTransform='matrix(-51.451 4.7 -52 -571.44 517.01 0.0000072623)'><stop stop-color='rgba(199,45,101,1)' offset='0'/><stop stop-color='rgba(210,55,96,1)' offset='0.48442'/><stop stop-color='rgba(210,55,85,1)' offset='1'/></radialGradient></defs></svg>");
+  --gradient-button-full-pressed: linear-gradient(90deg, rgb(235, 76, 96) 0%, rgb(235, 76, 96) 100%), url("data:image/svg+xml;utf8,<svg viewBox='0 0 488 47' xmlns='http://www.w3.org/2000/svg' preserveAspectRatio='none'><rect x='0' y='0' height='100%' width='100%' fill='url(%23grad)' opacity='1'/><defs><radialGradient id='grad' gradientUnits='userSpaceOnUse' cx='0' cy='0' r='10' gradientTransform='matrix(-48.285 4.7 -48.8 -571.44 485.19 0.0000072623)'><stop stop-color='rgba(199,45,101,1)' offset='0'/><stop stop-color='rgba(210,55,96,1)' offset='0.48442'/><stop stop-color='rgba(210,55,85,1)' offset='1'/></radialGradient></defs></svg>"), url("data:image/svg+xml;utf8,<svg viewBox='0 0 488 47' xmlns='http://www.w3.org/2000/svg' preserveAspectRatio='none'><rect x='0' y='0' height='100%' width='100%' fill='url(%23grad)' opacity='1'/><defs><radialGradient id='grad' gradientUnits='userSpaceOnUse' cx='0' cy='0' r='10' gradientTransform='matrix(-48.285 4.7 -48.8 -571.44 485.19 0.0000072623)'><stop stop-color='rgba(199,45,101,1)' offset='0'/><stop stop-color='rgba(210,55,96,1)' offset='0.48442'/><stop stop-color='rgba(210,55,85,1)' offset='1'/></radialGradient></defs></svg>");
+  --gradient-button-small-default: url("data:image/svg+xml;utf8,<svg viewBox='0 0 91 48' xmlns='http://www.w3.org/2000/svg' preserveAspectRatio='none'><rect x='0' y='0' height='100%' width='100%' fill='url(%23grad)' opacity='1'/><defs><radialGradient id='grad' gradientUnits='userSpaceOnUse' cx='0' cy='0' r='10' gradientTransform='matrix(9.4599 -5.2201e-7 9.8964e-7 67.85 -3.5989 48)'><stop stop-color='rgba(211,55,83,1)' offset='0'/><stop stop-color='rgba(209,54,96,1)' offset='0.52835'/><stop stop-color='rgba(199,45,101,1)' offset='1'/></radialGradient></defs></svg>");
+  --gradient-button-small-hover: url("data:image/svg+xml;utf8,<svg viewBox='0 0 91 48' xmlns='http://www.w3.org/2000/svg' preserveAspectRatio='none'><rect x='0' y='0' height='100%' width='100%' fill='url(%23grad)' opacity='1'/><defs><radialGradient id='grad' gradientUnits='userSpaceOnUse' cx='0' cy='0' r='10' gradientTransform='matrix(-9.0039 4.8 -9.1 -583.6 90.476 0.0000074169)'><stop stop-color='rgba(199,45,101,1)' offset='0'/><stop stop-color='rgba(210,55,96,1)' offset='0.48442'/><stop stop-color='rgba(210,55,85,1)' offset='1'/></radialGradient></defs></svg>");
+  --gradient-button-small-pressed: linear-gradient(90deg, rgb(235, 76, 96) 0%, rgb(235, 76, 96) 100%), url("data:image/svg+xml;utf8,<svg viewBox='0 0 91 48' xmlns='http://www.w3.org/2000/svg' preserveAspectRatio='none'><rect x='0' y='0' height='100%' width='100%' fill='url(%23grad)' opacity='1'/><defs><radialGradient id='grad' gradientUnits='userSpaceOnUse' cx='0' cy='0' r='10' gradientTransform='matrix(-9.0039 4.8 -9.1 -583.6 90.476 0.0000074169)'><stop stop-color='rgba(199,45,101,1)' offset='0'/><stop stop-color='rgba(210,55,96,1)' offset='0.48442'/><stop stop-color='rgba(210,55,85,1)' offset='1'/></radialGradient></defs></svg>"), url("data:image/svg+xml;utf8,<svg viewBox='0 0 91 48' xmlns='http://www.w3.org/2000/svg' preserveAspectRatio='none'><rect x='0' y='0' height='100%' width='100%' fill='url(%23grad)' opacity='1'/><defs><radialGradient id='grad' gradientUnits='userSpaceOnUse' cx='0' cy='0' r='10' gradientTransform='matrix(-9.0039 4.8 -9.1 -583.6 90.476 0.0000074169)'><stop stop-color='rgba(199,45,101,1)' offset='0'/><stop stop-color='rgba(210,55,96,1)' offset='0.48442'/><stop stop-color='rgba(210,55,85,1)' offset='1'/></radialGradient></defs></svg>");
+  --gradient-card-reserve: url("data:image/svg+xml;utf8,<svg viewBox='0 0 325 51' xmlns='http://www.w3.org/2000/svg' preserveAspectRatio='none'><rect x='0' y='0' height='100%' width='100%' fill='url(%23grad)' opacity='1'/><defs><radialGradient id='grad' gradientUnits='userSpaceOnUse' cx='0' cy='0' r='10' gradientTransform='matrix(33.785 -5.5463e-7 0.0000035344 72.091 -12.853 51)'><stop stop-color='rgba(211,55,83,1)' offset='0'/><stop stop-color='rgba(209,54,96,1)' offset='0.52835'/><stop stop-color='rgba(199,45,101,1)' offset='1'/></radialGradient></defs></svg>");
+  --gradient-colors-1: linear-gradient(90deg, rgb(235, 76, 96) 0%, rgb(235, 76, 96) 100%), url("data:image/svg+xml;utf8,<svg viewBox='0 0 156 64' xmlns='http://www.w3.org/2000/svg' preserveAspectRatio='none'><rect x='0' y='0' height='100%' width='100%' fill='url(%23grad)' opacity='1'/><defs><radialGradient id='grad' gradientUnits='userSpaceOnUse' cx='0' cy='0' r='10' gradientTransform='matrix(-15.435 6.4 -15.6 -778.13 155.1 0.0000098892)'><stop stop-color='rgba(199,45,101,1)' offset='0'/><stop stop-color='rgba(210,55,96,1)' offset='0.48442'/><stop stop-color='rgba(210,55,85,1)' offset='1'/></radialGradient></defs></svg>"), url("data:image/svg+xml;utf8,<svg viewBox='0 0 156 64' xmlns='http://www.w3.org/2000/svg' preserveAspectRatio='none'><rect x='0' y='0' height='100%' width='100%' fill='url(%23grad)' opacity='1'/><defs><radialGradient id='grad' gradientUnits='userSpaceOnUse' cx='0' cy='0' r='10' gradientTransform='matrix(-15.435 6.4 -15.6 -778.13 155.1 0.0000098892)'><stop stop-color='rgba(199,45,101,1)' offset='0'/><stop stop-color='rgba(210,55,96,1)' offset='0.48442'/><stop stop-color='rgba(210,55,85,1)' offset='1'/></radialGradient></defs></svg>");
+  --gradient-colors-2: url("data:image/svg+xml;utf8,<svg viewBox='0 0 156 64' xmlns='http://www.w3.org/2000/svg' preserveAspectRatio='none'><rect x='0' y='0' height='100%' width='100%' fill='url(%23grad)' opacity='1'/><defs><radialGradient id='grad' gradientUnits='userSpaceOnUse' cx='0' cy='0' r='10' gradientTransform='matrix(16.217 -6.9601e-7 0.0000016965 90.467 -6.1695 64)'><stop stop-color='rgba(211,55,83,1)' offset='0'/><stop stop-color='rgba(209,54,96,1)' offset='0.52835'/><stop stop-color='rgba(199,45,101,1)' offset='1'/></radialGradient></defs></svg>");
+  --gradient-colors-3: url("data:image/svg+xml;utf8,<svg viewBox='0 0 156 64' xmlns='http://www.w3.org/2000/svg' preserveAspectRatio='none'><rect x='0' y='0' height='100%' width='100%' fill='url(%23grad)' opacity='1'/><defs><radialGradient id='grad' gradientUnits='userSpaceOnUse' cx='0' cy='0' r='10' gradientTransform='matrix(-15.435 6.4 -15.6 -778.13 155.1 0.0000098892)'><stop stop-color='rgba(199,45,101,1)' offset='0'/><stop stop-color='rgba(210,55,96,1)' offset='0.48442'/><stop stop-color='rgba(210,55,85,1)' offset='1'/></radialGradient></defs></svg>");
+  --leading-normal: 1.5;  /* synthesized 0.30 */
+  --leading-tight: 1.25;  /* synthesized 0.30 */
+  --radius-full: 9999px;  /* synthesized 0.30 */
+  --radius-lg: 12px;
+  --radius-md: 8px;
+  --radius-sm: 4px;  /* synthesized 0.30 */
+  --shadow-card-drop-shadow: 0px 6px 8px 0px #0000001F;
+  --shadow-card-panel-shadow: 0px 6px 16px 0px #0000001F;
+  --shadow-lg: 0 12px 32px rgba(0,0,0,.12);  /* synthesized 0.30 */
+  --shadow-md: 0 4px 12px rgba(0,0,0,.08);  /* synthesized 0.30 */
+  --shadow-sm: 0 1px 2px rgba(0,0,0,.06);  /* synthesized 0.30 */
+  --spacing-card-length-2: 2px;
+  --spacing-card-length-4: 4px;
+  --spacing-card-length-6: 6px;
+  --spacing-card-length-8: 8px;
+  --spacing-card-length-9: 9px;
+  --spacing-card-length-12: 12px;
+  --spacing-card-length-13: 13px;
+  --spacing-card-length-14: 14px;
+  --spacing-card-length-15: 15px;
+  --spacing-card-length-16: 16px;
+  --spacing-card-length-17: 17px;
+  --spacing-card-length-24: 24px;
+  --spacing-card-length-26: 26px;
+  --spacing-card-length-30: 30px;
+  --spacing-card-length-36: 36px;
+  --spacing-card-length-37: 37px;
+  --spacing-card-length-42: 42px;
+  --spacing-card-length-49: 49px;
+  --spacing-card-length-56: 56px;
+  --spacing-card-length-57: 57px;
+  --spacing-card-length-67: 67px;
+  --spacing-card-length-74: 74px;
+  --spacing-card-length-78: 78px;
+  --spacing-card-length-85: 85px;
+  --spacing-card-length-86: 86px;
+  --spacing-card-length-100: 100px;
+  --spacing-card-length-102: 102px;
+  --spacing-card-length-106: 106px;
+  --spacing-card-length-113: 113px;
+  --spacing-card-length-124: 124px;
+  --spacing-card-length-127: 127px;
+  --spacing-card-length-129: 129px;
+  --spacing-card-length-138: 138px;
+  --spacing-card-length-139: 139px;
+  --spacing-card-length-142: 142px;
+  --spacing-card-length-154: 154px;
+  --spacing-card-length-156: 156px;
+  --spacing-card-length-160: 160px;
+  --spacing-card-length-163: 163px;
+  --spacing-card-length-178: 178px;
+  --spacing-card-length-179: 179px;
+  --spacing-card-length-186: 186px;
+  --spacing-card-length-193: 193px;
+  --spacing-card-length-198: 198px;
+  --spacing-card-length-204: 204px;
+  --spacing-card-length-209: 209px;
+  --spacing-card-length-211: 211px;
+  --spacing-card-length-212: 212px;
+  --spacing-card-length-218: 218px;
+  --spacing-card-length-220: 220px;
+  --spacing-card-length-227: 227px;
+  --spacing-card-length-228: 228px;
+  --spacing-card-length-235: 235px;
+  --spacing-card-length-244: 244px;
+  --spacing-card-length-251: 251px;
+  --spacing-card-length-255: 255px;
+  --spacing-card-length-263: 263px;
+  --spacing-card-length-268: 268px;
+  --spacing-card-length-273: 273px;
+  --spacing-card-length-276: 276px;
+  --spacing-card-length-284: 284px;
+  --spacing-card-length-287: 287px;
+  --spacing-card-length-289: 289px;
+  --spacing-card-length-294: 294px;
+  --spacing-card-length-295: 295px;
+  --spacing-card-length-301: 301px;
+  --spacing-card-length-303: 303px;
+  --spacing-card-length-308: 308px;
+  --spacing-card-length-309: 309px;
+  --spacing-card-length-317: 317px;
+  --spacing-card-length-319: 319px;
+  --spacing-card-length-324: 324px;
+  --spacing-card-length-325: 325px;
+  --spacing-card-length-327: 327px;
+  --spacing-card-length-328: 328px;
+  --spacing-card-length-329: 329px;
+  --spacing-card-length-352: 352px;
+  --spacing-card-length-364: 364px;
+  --spacing-card-length-373: 373px;
+  --spacing-card-length-387: 387px;
+  --spacing-card-length-395: 395px;
+  --spacing-card-length-399: 399px;
+  --spacing-card-length-413: 413px;
+  --spacing-card-length-422: 422px;
+  --spacing-card-length-429: 429px;
+  --spacing-card-length-432: 432px;
+  --spacing-card-length-442: 442px;
+  --spacing-card-length-465: 465px;
+  --spacing-card-length-466: 466px;
+  --spacing-card-length-477: 477px;
+  --spacing-card-length-489: 489px;
+  --spacing-card-length-509: 509px;
+  --spacing-card-length-532: 532px;
+  --spacing-card-length-0-5: 0.5px;
+  --spacing-card-length-162-5: 162.5px;
+  --spacing-card-length-negative-1: -1px;
+  --spacing-card-length-negative-2: -2px;
+  --spacing: 4px;
+
+}

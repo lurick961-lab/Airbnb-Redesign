@@ -1,0 +1,86 @@
+[
+  {
+    "name": "Anmok Beach House",
+    "location": "Gangneung · Entire home",
+    "dates": "Dec 14 – 19",
+    "price": "$240 night",
+    "rating": "4.98"
+  },
+  {
+    "name": "Coffee Street Studio",
+    "location": "Anmok · Private studio",
+    "dates": "Dec 14 – 19",
+    "price": "$128 night",
+    "rating": "4.92"
+  },
+  {
+    "name": "Pine Garden Retreat",
+    "location": "Gangneung · Guest suite",
+    "dates": "Dec 14 – 19",
+    "price": "$175 night",
+    "rating": "4.95"
+  },
+  {
+    "name": "Winter Garden House",
+    "location": "Gangmun · Entire home",
+    "dates": "Dec 14 – 19",
+    "price": "$210 night",
+    "rating": "4.89"
+  },
+  {
+    "name": "Harbour Loft",
+    "location": "Jumunjin · Entire loft",
+    "dates": "Dec 14 – 19",
+    "price": "$156 night",
+    "rating": "4.93"
+  },
+  {
+    "name": "The Courtyard Stay",
+    "location": "Gangneung · Guesthouse",
+    "dates": "Dec 14 – 19",
+    "price": "$164 night",
+    "rating": "4.94"
+  },
+  {
+    "name": "Sage Hill Cottage",
+    "location": "Daegwallyeong · Cottage",
+    "dates": "Dec 14 – 19",
+    "price": "$195 night",
+    "rating": "4.96"
+  },
+  {
+    "name": "Lakeview Studio",
+    "location": "Gyeongpo · Private studio",
+    "dates": "Dec 14 – 19",
+    "price": "$142 night",
+    "rating": "4.88"
+  },
+  {
+    "name": "East Shore House",
+    "location": "Gangmun · Entire home",
+    "dates": "Dec 14 – 19",
+    "price": "$232 night",
+    "rating": "4.97"
+  },
+  {
+    "name": "Ojuk Garden Suite",
+    "location": "Gangneung · Guest suite",
+    "dates": "Dec 14 – 19",
+    "price": "$169 night",
+    "rating": "4.90"
+  },
+  {
+    "name": "Sandpine Cabin",
+    "location": "Sacheon · Entire cabin",
+    "dates": "Dec 14 – 19",
+    "price": "$181 night",
+    "rating": "4.95"
+  },
+  {
+    "name": "Sunrise Apartment",
+    "location": "Jeongdongjin · Apartment",
+    "dates": "Dec 14 – 19",
+    "price": "$158 night",
+    "rating": "4.91"
+  }
+]

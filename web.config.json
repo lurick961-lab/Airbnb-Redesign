@@ -1,0 +1,9 @@
+{
+  "schema_version": 2,
+  "title": "Coastal stays",
+  "locale": "en",
+  "pages": [
+    {"name": "Home", "path": "/", "entry": "my-website/pages/HomePage.tsx", "title": "Coastal stays | Airbnb"},
+    {"name": "ListingDetail", "path": "/stays/anmok-beach-house", "entry": "my-website/pages/ListingDetailPage.tsx", "title": "Anmok Beach House | Airbnb"}
+  ]
+}
